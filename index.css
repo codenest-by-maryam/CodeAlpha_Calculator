@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ==== Main body CSS Begins ==== */
+.container {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #B6AE9F;
+}
+
+/* ==== Main body CSS Ends ==== */
+
+h1 {
+    text-align: center;
+    font-size: 67px;
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-bottom: 40px;
+    color: #334443;
+
+}
+
+/* ==== Calculator Body CSS Begins ==== */
+.container .calculator {
+    background: #3a4452;
+    padding: 25px 20px;
+    border-radius: 25px;
+    border: 5px solid rgba(80, 80, 80, 0.515);
+    box-shadow: inset 0 0 15px rgba(0, 0, 0, 0.415);
+}
+
+/* ==== Calculator Body CSS Ends ==== */
+
+/* ==== Input buttons CSS Begins ==== */
+.calculator form input {
+    width: 60px;
+    height: 60px;
+    border: 1px solid rgba(220, 220, 220, 0.084);
+    border-radius: 10px;
+    box-shadow: -2px -2px 7px rgba(255, 255, 255, 0.1), 5px 5px 15px rgba(0, 0, 0, 0.2);
+    background: transparent;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    margin: 5px;
+    transition: all 0.25s ease;
+}
+
+form input.equal {
+    width: 140px;
+}
+
+.calculator form input:focus {
+    box-shadow: none;
+    border: 1px solid blanchedalmond;
+}
+
+/* ==== Input buttons CSS Ends ==== */
+
+/* ==== Display Screen CSS Begins ==== */
+form .display {
+    display: flex;
+    justify-content: flex-end;
+    margin: 20px 0 30px 0;
+}
+
+form .display input {
+    text-align: right;
+    flex: 1;
+    font-size: 35px;
+    padding: 0 5px;
+    box-shadow: 0 0 5px oldlace;
+    border: 2px solid whitesmoke;
+    background-color: rgba(128, 128, 128, 0.33);
+}
+
+/* ==== Display Screen CSS Ends ==== */
+
+/* ==== Tablet Responsive ==== */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .container {
+        /* padding: 30px 0; */
+    }
+
+    h1 {
+        font-size: 68px;
+        /* margin-bottom: 40px; */
+        margin: 40px 0;
+    }
+
+    .container .calculator {
+        padding: 38px 33px;
+        margin-bottom: 30px;
+    }
+
+    .calculator form input {
+        width: 71px;
+        height: 71px;
+    }
+
+    form input.equal {
+        width: 155.4px;
+    }
+}
+
+/* END */
+
+/* ==== Mobile Responsive ==== */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 52px;
+    }
+
+    .container .calculator {
+        padding: 25px 20px;
+    }
+
+    .calculator form input {
+        width: 58px;
+        height: 58px;
+    }
+
+    form input.equal {
+        width: 131px;
+    }
+}
+
+/* END */
